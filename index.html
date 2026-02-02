@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do App</title>
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; padding: 24px; }
+      .hint { color: #555; margin-top: 8px; }
+      label { display: block; margin: 16px 0 6px; }
+      input { width: min(520px, 100%); padding: 10px 12px; }
+    </style>
+  </head>
+  <body>
+    <h1>To-Do App</h1>
+    <p class="hint">If you can read this, <code>index.html</code> is being rendered.</p>
+
+    <label for="todo-input">New task</label>
+    <input
+      id="todo-input"
+      name="todo"
+      type="text"
+      placeholder="Type a task and press Enter..."
+      autofocus
+    />
+
+    <noscript>
+      <p class="hint">JavaScript is disabled. This page should still show the title and input.</p>
+    </noscript>
+  </body>
+</html>
